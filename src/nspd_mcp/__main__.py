@@ -50,17 +50,11 @@ def main() -> None:
     # Print experimental warning banner to stderr
     print(
         "\n"
-        f"╔══════════════════════════════════════════════════════════════╗\n"
-        f"║  nspd-mcp v{__version__} — EXPERIMENTAL RESEARCH PROTOTYPE     "
-        f"{' ' if len(__version__) < 7 else ''}║\n"
-        f"║                                                              ║\n"
-        "║  MCP server for Russian National Spatial Data System (НСПД) ║\n"
-        "║  https://nspd.gov.ru                                         ║\n"
-        "║                                                              ║\n"
-        "║  ⚠️  NOT FOR PRODUCTION USE                                   ║\n"
-        "║  Do NOT use for automated decision-making about real estate. ║\n"
-        "║  Data may be incomplete, outdated, or temporarily unavailable.║\n"
-        "╚══════════════════════════════════════════════════════════════╝\n",
+        f"nspd-mcp v{__version__} — EXPERIMENTAL RESEARCH PROTOTYPE\n"
+        "MCP server for Russian National Spatial Data System (https://nspd.gov.ru)\n"
+        "NOT FOR PRODUCTION USE\n"
+        "Do NOT use for automated decision-making about real estate.\n"
+        "Data may be incomplete, outdated, or temporarily unavailable.\n",
         file=sys.stderr,
         flush=True,
     )
