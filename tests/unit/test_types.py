@@ -271,9 +271,9 @@ class TestServerMetrics:
 
     def test_minimal(self) -> None:
         metrics = ServerMetrics(
-            server={"version": "1.0.1"},
+            server={"version": "1.0.2"},
         )
-        assert metrics.server["version"] == "1.0.1"
+        assert metrics.server["version"] == "1.0.2"
         assert metrics.iterative_search["max_iterations"] == 50
         assert metrics.iterative_search["max_levels"] == 3
 
@@ -284,7 +284,7 @@ class TestHealthStatus:
     def test_healthy(self) -> None:
         status = HealthStatus(
             status="healthy",
-            version="1.0.1",
+            version="1.0.2",
             startup_time="2026-01-01T00:00:00",
             layers_loaded=60,
         )
