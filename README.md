@@ -22,7 +22,7 @@
 ### Из исходного кода
 
 ```bash
-pip install nspd-mcp"
+pip install nspd-mcp
 ```
 
 ### Через Docker
